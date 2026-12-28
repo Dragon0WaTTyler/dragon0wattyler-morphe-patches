@@ -23,6 +23,16 @@ All apps use **one shared patch source and release bundle**. The pages below exp
 
 The current development metadata also includes **5 universal patches** (such as Clone app and Change installer source), plus a template/example entry. Supported versions shown above are examples or custom-patch targets, **not** a claim that every patch supports every listed version. For complete per-patch compatibility, consult the [generated development list](https://github.com/Dragon0WaTTyler/dragon0wattyler-morphe-patches/blob/dev/README.md#patches-list).
 
+## Social Media — Managing Saves
+
+**Dragon Smart Save / Dragon Rediscovery Engine** — **Planning (not released).**
+
+A proposed cross-platform saved-content manager for Instagram, Facebook, Reddit and Threads: manual organization with native collections and custom labels, rediscovery and optional saved-only feeds, original save-date preservation, automatic Notion synchronization, and portable exports for future self-hosting.
+
+[Read the full project roadmap](./apps/social-media-managing-saves/DRAGON_SMART_SAVE_ROADMAP.md).
+
+Compatibility with existing HushGram, Hushfacebook, HushThreads and Morphe patches is still under investigation. This project is not part of the current installable patch bundle.
+
 ## Install or update
 
 1. Use **Add to Morphe Manager** above, or add `Dragon0WaTTyler/dragon0wattyler-morphe-patches` as a patch source.
